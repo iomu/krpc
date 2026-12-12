@@ -8,7 +8,7 @@ pluginManagement {
 }
 
 plugins {
-    id("com.gradle.enterprise") version("3.7")
+    id("com.gradle.enterprise") version("3.19.2")
 }
 
 enableFeaturePreview("VERSION_CATALOGS")
